@@ -23,6 +23,7 @@
 - **[Published Research](#user-content-published-research)** (50+ publications · [ORCID portfolio](https://orcid.org/0009-0008-0141-4690))
   - [ICML 2026 Papers](#user-content-icml-papers): 4 papers, multi-agent orchestration, model routing, prompt-injection defense, compound AI reliability
   - [Books](#user-content-books): Elsevier & Springer Nature
+  - [Open Source Books](#user-content-open-source-books): *Applied Statistics for Data Science, Machine Learning, and AI Engineers*, free and interactive
   - [Peer-Reviewed Research](#user-content-peer-reviewed): IEEE, Journal of Physics, Applied and Computational Engineering, SSRN
 
 - **[Thought Leadership](#user-content-thought-leadership)** (25+ articles · 10-article series · 5 talks)
@@ -69,6 +70,17 @@ Publication portfolio: [orcid.org/0009-0008-0141-4690](https://orcid.org/0009-00
 
 - 📘 [*Applications of Artificial Intelligence in Healthcare*](https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443439346000365), **Elsevier**
 - 📘 [*AI for Advanced Manufacturing and Industrial Applications*](http://dx.doi.org/10.1007/978-3-031-86091-1), **Springer Nature**
+
+<a id="open-source-books"></a>
+**Open Source Books**
+
+- 📘 [*Applied Statistics for Data Science, Machine Learning, and AI Engineers*](https://rudrendupaul.github.io/python-statistics-for-data-science-ml-ai-engineers/): A Practical, Open-Source Guide to Regression, Gradient Boosting, Bayesian Methods, and A/B Testing in Python
+
+  A free, interactive statistics handbook for data scientists, ML engineers, and AI practitioners, built around one running dataset of simulated API response times from descriptive statistics through Bayesian experimentation.
+
+  **Topics:** descriptive statistics, hypothesis testing, and probability distributions; regression modeling, cross-validation, regression splines, decision trees, random forests, XGBoost, and LightGBM; Bayesian linear regression, Bayesian model selection, Gaussian processes, Bayesian Additive Regression Trees (BART), Bayesian gradient boosting, and Bayesian A/B testing.
+
+  **Interactive elements:** every chapter ships runnable Python source in plain Markdown, plus draggable, server-free interactive Plotly charts illustrating sampling bias, Simpson's paradox, and Bayesian shrinkage effects.
 
 <a id="peer-reviewed"></a>
 **Peer-Reviewed Research**
