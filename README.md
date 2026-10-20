@@ -22,6 +22,7 @@
 
 - **[Published Research](#user-content-published-research)** (50+ publications · [ORCID portfolio](https://orcid.org/0009-0008-0141-4690))
   - [ICML 2026 Papers](#user-content-icml-papers): 4 papers, multi-agent orchestration, model routing, prompt-injection defense, compound AI reliability
+  - [NeurIPS 2026 Papers](#user-content-neurips-papers): 3 papers, enterprise LLM deployment, MLOps-to-LLMOps transition, agent self-evolution from production failures
   - [Books](#user-content-books): Elsevier & Springer Nature
   - [Open Source Books](#user-content-open-source-books): *Applied Statistics for Data Science, Machine Learning, and AI Engineers*, free and interactive
   - [Peer-Reviewed Research](#user-content-peer-reviewed): IEEE, Journal of Physics, Applied and Computational Engineering, SSRN
@@ -64,6 +65,15 @@ Publication portfolio: [orcid.org/0009-0008-0141-4690](https://orcid.org/0009-00
 | AgenticUQ | Heterogeneous model routing | [*AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows*](https://icml.cc/virtual/2026/74502) |
 | AIWILD | Prompt injection defense | [*Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems*](https://icml.cc/virtual/2026/67971) |
 | AIWILD | Compound AI system reliability | [*Compound AI System Reliability: A Failure Taxonomy and Resilience Pattern Catalog from 150 Production Incidents*](https://icml.cc/virtual/2026/67983) |
+
+<a id="neurips-papers"></a>
+**NeurIPS 2026:** 3 papers published across various workshops on multi-agent systems and agentic AI frameworks at the top 3 global AI/ML conference.
+
+| Workshop | Topic | Article |
+|----------|-------|---------|
+| Meta-Agents | Enterprise LLM deployment patterns | [*From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems*](https://neurips.cc/virtual/2026/loc/sydney/169888) |
+| CLEA | Enterprise AI operations | [*The MLOps-to-LLMOps Transition Demands a New Operational Paradigm*](https://neurips.cc/virtual/2026/loc/atlanta/165723) |
+| TTCL | Agent self-evolution | [*A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures*](https://neurips.cc/virtual/2026/loc/atlanta/165638) |
 
 <a id="books"></a>
 **Books (2)**
