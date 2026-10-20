@@ -72,8 +72,8 @@ Publication portfolio: [orcid.org/0009-0008-0141-4690](https://orcid.org/0009-00
 | Workshop | Topic | Article |
 |----------|-------|---------|
 | Meta-Agents | Enterprise LLM deployment patterns | [*From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems*](https://neurips.cc/virtual/2026/loc/sydney/169888) |
-| CLEA | Enterprise AI operations | [*The MLOps-to-LLMOps Transition Demands a New Operational Paradigm*](https://neurips.cc/virtual/2026/loc/atlanta/165723) |
-| TTCL | Agent self-evolution | [*A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures*](https://neurips.cc/virtual/2026/loc/atlanta/165638) |
+| CLEA | Enterprise AI operations | [*Position: The MLOps-to-LLMOps Transition Demands a New Operational Paradigm*](https://neurips.cc/virtual/2026/loc/atlanta/165723) |
+| TTCL | Agent self-evolution | [*Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures*](https://neurips.cc/virtual/2026/loc/atlanta/165638) |
 
 <a id="books"></a>
 **Books (2)**
