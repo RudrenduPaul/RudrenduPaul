@@ -1,4 +1,4 @@
-# Rudrendu Paul, Agent-Native B2A/A2A Builder · Applied AI/ML Leader · Published Author (ICML) · Open Source Contributor
+# Rudrendu Paul, Agent-Native B2A/A2A Builder · Applied AI/ML Leader · Published Author (ICML, NeurIPS, Springer Nature, Elsevier, IEEE) · Open Source Contributor
 
 **Fortune 50 AI/ML · ICML · Springer Nature · Elsevier · IEEE · OSS Contributor to HuggingFace Transformers · scikit-learn · vLLM · MCP**
 
