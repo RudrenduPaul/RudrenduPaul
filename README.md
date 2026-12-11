@@ -203,7 +203,7 @@ Contributing to the infrastructure layer of AI, the frameworks, SDKs, and toolin
 <a id="merged-contributions"></a>
 ### ✅ Contributions Merged, Approved, and Acknowledged
 
-- **16 OSS contributions merged** across **9 repos**: HuggingFace Transformers, TRL, PEFT, scikit-learn, Optuna, Instructor, Ray, Google ADK, and Pandas
+- **17 OSS contributions merged (one co-authored)** across **9 repos**: HuggingFace Transformers, TRL, PEFT, scikit-learn, Optuna, Instructor, Ray, Google ADK, and Pandas
 - **11 additional PRs** opened across HuggingFace Accelerate, Optimum, Tokenizers, Datasets, chat-ui, lighteval, and PyTorch Lightning: all narrow, single-purpose fixes (type hints, bugfixes, docs), each independently duplicate-checked and policy-checked before submission
 - **2 more in the pipeline**: a PR approved by a maintainer awaiting final merge (sklearn #33728), plus a contribution acknowledged and shipped by the maintainer team
 - **42 PRs under review** across 17 repos: Anthropic Cookbook, OpenAI Cookbook, HuggingFace Tokenizers, HuggingFace Accelerate, scikit-learn, HuggingFace TRL, chat-ui, HuggingFace Datasets, HuggingFace Evaluate, lighteval, HuggingFace PEFT (consolidated), Anthropic Courses, vLLM, spaCy, MCP, HuggingFace Optimum, and PyTorch Lightning
