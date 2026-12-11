@@ -18,7 +18,7 @@
     - TRL
     - PEFT
     - Google ADK
-  - [Open Pull Requests](#user-content-open-prs): 43 PRs under review across 17 repos
+  - [Open Pull Requests](#user-content-open-prs): 42 PRs under review across 17 repos
 
 - **[Published Research](#user-content-published-research)** (50+ publications · [ORCID portfolio](https://orcid.org/0009-0008-0141-4690))
   - [ICML 2026 Papers](#user-content-icml-papers): 4 papers, multi-agent orchestration, model routing, prompt-injection defense, compound AI reliability
@@ -206,7 +206,7 @@ Contributing to the infrastructure layer of AI, the frameworks, SDKs, and toolin
 - **16 OSS contributions merged** across **9 repos**: HuggingFace Transformers, TRL, PEFT, scikit-learn, Optuna, Instructor, Ray, Google ADK, and Pandas
 - **11 additional PRs** opened across HuggingFace Accelerate, Optimum, Tokenizers, Datasets, chat-ui, lighteval, and PyTorch Lightning: all narrow, single-purpose fixes (type hints, bugfixes, docs), each independently duplicate-checked and policy-checked before submission
 - **2 more in the pipeline**: a PR approved by a maintainer awaiting final merge (sklearn #33728), plus a contribution acknowledged and shipped by the maintainer team
-- **43 PRs under review** across 17 repos: Anthropic Cookbook, OpenAI Cookbook, HuggingFace Tokenizers, HuggingFace Accelerate, scikit-learn, HuggingFace TRL, chat-ui, HuggingFace Datasets, HuggingFace Evaluate, lighteval, HuggingFace PEFT (consolidated), Anthropic Courses, vLLM, spaCy, MCP, HuggingFace Optimum, and PyTorch Lightning
+- **42 PRs under review** across 17 repos: Anthropic Cookbook, OpenAI Cookbook, HuggingFace Tokenizers, HuggingFace Accelerate, scikit-learn, HuggingFace TRL, chat-ui, HuggingFace Datasets, HuggingFace Evaluate, lighteval, HuggingFace PEFT (consolidated), Anthropic Courses, vLLM, spaCy, MCP, HuggingFace Optimum, and PyTorch Lightning
 
 These contributions are now part of the official codebases used by millions of engineers worldwide.
 
@@ -225,6 +225,10 @@ Fixed a crash in `get_device_capability()` in **HuggingFace Transformers** (158K
 **✅ [optuna/optuna #6631](https://github.com/optuna/optuna/pull/6631) (merged)**
 
 Fixed a Sphinx RST directive typo in **Optuna** (11K&nbsp;⭐), correcting `.. note:` to `.. note::` in the `QMCSampler` docstring, which prevented the note from rendering in the documentation. "Good catch!" response from maintainer before merge.
+
+**✅ [huggingface/trl #8899](https://github.com/huggingface/trl/pull/8899) (merged, co-authored)**
+
+Co-authored the Mistral 7B v0.3 / Mixtral 8x22B training chat template in **HuggingFace TRL** (12K&nbsp;⭐), which adds `{% generation %}` markers so `assistant_only_loss=True` works with these checkpoints. A TRL maintainer took over my original PR (#6689) after Mistral updated its v0.1/v0.2 templates, merged it as #8899, and credited me as co-author.
 
 **✅ [huggingface/trl #5527](https://github.com/huggingface/trl/pull/5527) (merged)**
 
@@ -325,7 +329,6 @@ Submitted docstrings for the `Computer` and `AsyncComputer` abstract methods in 
 | [#4153](https://github.com/huggingface/accelerate/pull/4153) | **HuggingFace Accelerate**&nbsp;·&nbsp;8.5K&nbsp;⭐ | Type hints in `checkpointing.py` (save/load accelerator + custom state) (Submitted Aug 9) |
 | [#1324](https://github.com/huggingface/lighteval/pull/1324) | **lighteval**&nbsp;·&nbsp;5K&nbsp;⭐ | Fix stale "openai" backend reference in CLI `--help` text (Submitted Aug 9) |
 | [#8454](https://github.com/huggingface/datasets/pull/8454) | **HuggingFace Datasets**&nbsp;·&nbsp;19K&nbsp;⭐ | Fix `ClassLabel.names` YAML serialization bug (`numpy.str_` broke `push_to_hub()`) (Submitted Aug 9) |
-| [#6689](https://github.com/huggingface/trl/pull/6689) | **HuggingFace TRL**&nbsp;·&nbsp;12K&nbsp;⭐ | Mistral (v0.3) training chat template with `{% generation %}` markers (Submitted Aug 9) |
 | [#6690](https://github.com/huggingface/trl/pull/6690) | **HuggingFace TRL**&nbsp;·&nbsp;12K&nbsp;⭐ | OLMo3 training chat template with `{% generation %}` markers (Submitted Aug 9) |
 | [#6691](https://github.com/huggingface/trl/pull/6691) | **HuggingFace TRL**&nbsp;·&nbsp;12K&nbsp;⭐ | Falcon3 training chat template with `{% generation %}` markers (Submitted Aug 9) |
 
