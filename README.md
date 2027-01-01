@@ -8,7 +8,7 @@
 
 - **Published Researcher & Author:** 7+ NeurIPS and ICML 2026 workshop papers, books with Springer Nature and Elsevier, IEEE Senior Member, NeurIPS Reviewer ([Google Scholar](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en) | [ORCID](https://orcid.org/0009-0008-0141-4690)).
 - **Causal Inference & Statistical Education:** a 10-article [Product Experimentation & Causal Inference series](#causal-inference-series) on freeCodeCamp (14M+ monthly visitors), plus an interactive [open-source book](#open-source-books) on applied statistics and Bayesian methods in Python.
-- **Flagship OSS contributions:** 20 [merged pull requests](#merged-contributions) across Hugging Face Transformers (170K+ stars), scikit-learn (68K+ stars), Ray (44K+ stars), Pandas, TRL, PEFT, Accelerate, Optuna, Instructor, and Google ADK.
+- **Flagship OSS Contributions:** 20 [merged pull requests](#merged-contributions) across Hugging Face Transformers (170K+ stars), scikit-learn (68K+ stars), Ray (44K+ stars), Pandas, TRL, PEFT, Accelerate, Optuna, Instructor, and Google ADK.
 - **Agent-Native OSS Tooling:** 30+ self-built [CLIs, MCP servers, and statistical evaluation libraries](#open-source-agent-native-tools) with 40K+ combined downloads across npm and PyPI.
 
 ---
