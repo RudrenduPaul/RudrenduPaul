@@ -15,9 +15,7 @@
 
 ## Contents
 
-- **Open Source Contributions**
-  - [Merged Contributions](#merged-contributions): 20 merged PRs across 10 repositories
-  - [Agent-Native Tools](#open-source-agent-native-tools): 30+ CLIs, MCP servers, and libraries
+- [What I Do](#what-i-do)
 
 - **[Published Research, Books & Statistics Handbook](#published-research)**
   - [ICML 2026 Papers](#icml-papers): 4 workshop papers
@@ -30,8 +28,11 @@
   - [Causal Inference Series](#causal-inference-series): 10 articles on freeCodeCamp
   - [Industry Articles & Conference Talks](#articles): 25+ articles and 5 talks
 
-- **About**
-  - [What I Do](#what-i-do) | [Stack](#stack) | [Connect](#connect)
+- **Open Source Contributions**
+  - [Merged Contributions](#merged-contributions): 20 merged PRs across 10 repositories
+  - [Agent-Native Tools](#open-source-agent-native-tools): 30+ CLIs, MCP servers, and libraries
+
+- [Stack](#stack) | [Connect](#connect)
 
 ---
 
