@@ -125,10 +125,12 @@ All Python notebooks: [product-experimentation-causal-inference-genai-llm](https
 | Propensity scores | [*Product Experimentation with Propensity Scores: Causal Inference for LLM-Based Features in Python*](https://www.freecodecamp.org/news/product-experimentation-with-propensity-scores-causal-inference-for-llm-based-features-in-python/) |
 
 <a id="articles"></a>
-**Industry Thought Leadership (25+ Articles) & Conference Talks (5):** O'Reilly Radar, freeCodeCamp, DZone, HackerNoon, Swiss Cognitive, AI Summit NY, IEEE NAPS, WPI Fintech Lab, and more.
+### Industry Thought Leadership (25+ Articles) & Conference Talks (5)
+
+O'Reilly Radar, freeCodeCamp, DZone, HackerNoon, Swiss Cognitive, AI Summit NY, IEEE NAPS, WPI Fintech Lab, and more.
 
 <details>
-<summary>View all 25+ industry articles and 5 conference talks</summary>
+<summary><h3>📂 View all 25+ industry articles and 5 conference talks (click to expand)</h3></summary>
 <br>
 
 | Platform | Reach | Articles |
@@ -175,7 +177,7 @@ All Python notebooks: [product-experimentation-causal-inference-genai-llm](https
 | [Hugging Face Accelerate](https://github.com/huggingface/accelerate) | 10K+ | [2](https://github.com/huggingface/accelerate/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Type hints for memory and checkpointing utilities |
 
 <details>
-<summary>View detailed breakdown of all merged PRs</summary>
+<summary><h3>📂 View detailed breakdown of all merged PRs (click to expand)</h3></summary>
 <br>
 
 **✅ [huggingface/transformers #45352](https://github.com/huggingface/transformers/pull/45352) (merged)**
@@ -283,7 +285,7 @@ Submitted docstrings for the `Computer` and `AsyncComputer` abstract methods in 
 | [**TruthRoute**](https://github.com/RudrenduPaul/TruthRoute) | Cross-model divergence scoring across OpenAI, Anthropic, and Gemini | TypeScript / npm / MCP |
 
 <details>
-<summary>View full catalog of 30+ agent-native CLIs & MCP servers</summary>
+<summary><h3>📂 View full catalog of 30+ agent-native CLIs & MCP servers (click to expand)</h3></summary>
 <br>
 
 Downloads: npm for calendar year 2026 plus PyPI for the last 180 days (mirrors excluded), as of January 1, 2027. Also launched on [Product Hunt](https://www.producthunt.com/@rudrendu_paul_ai/activity).
