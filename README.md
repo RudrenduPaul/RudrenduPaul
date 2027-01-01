@@ -6,10 +6,32 @@
 
 15+ years building production causal measurement science, experimentation frameworks, and applied ML systems at Fortune 50 scale, turning rigorous statistics into measurable revenue impact. Complemented by peer-reviewed AI research, open-source infrastructure contributions, and production Agentic AI tooling.
 
-- **Published researcher and author:** 7+ NeurIPS and ICML 2026 workshop papers, books with Springer Nature and Elsevier, IEEE Senior Member, NeurIPS Reviewer ([Google Scholar](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en) | [ORCID](https://orcid.org/0009-0008-0141-4690)).
-- **Causal inference and statistical education:** a 10-article [Product Experimentation & Causal Inference series](#causal-inference-series) on freeCodeCamp (14M+ monthly visitors), plus an interactive [open-source book](#open-source-books) on applied statistics and Bayesian methods in Python.
+- **Published Researcher & Author:** 7+ NeurIPS and ICML 2026 workshop papers, books with Springer Nature and Elsevier, IEEE Senior Member, NeurIPS Reviewer ([Google Scholar](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en) | [ORCID](https://orcid.org/0009-0008-0141-4690)).
+- **Causal Inference & Statistical Education:** a 10-article [Product Experimentation & Causal Inference series](#causal-inference-series) on freeCodeCamp (14M+ monthly visitors), plus an interactive [open-source book](#open-source-books) on applied statistics and Bayesian methods in Python.
 - **Flagship OSS contributions:** 20 [merged pull requests](#merged-contributions) across Hugging Face Transformers (170K+ stars), scikit-learn (68K+ stars), Ray (44K+ stars), Pandas, TRL, PEFT, Accelerate, Optuna, Instructor, and Google ADK.
-- **Agent-native OSS tooling:** 30+ self-built [CLIs, MCP servers, and statistical evaluation libraries](#open-source-agent-native-tools) with 40K+ combined downloads across npm and PyPI.
+- **Agent-Native OSS Tooling:** 30+ self-built [CLIs, MCP servers, and statistical evaluation libraries](#open-source-agent-native-tools) with 40K+ combined downloads across npm and PyPI.
+
+---
+
+## Contents
+
+- **Open Source Contributions**
+  - [Merged Contributions](#merged-contributions): 20 merged PRs across 10 repositories
+  - [Agent-Native Tools](#open-source-agent-native-tools): 30+ CLIs, MCP servers, and libraries
+
+- **[Published Research, Books & Statistics Handbook](#published-research)**
+  - [ICML 2026 Papers](#icml-papers): 4 workshop papers
+  - [NeurIPS 2026 Papers](#neurips-papers): 3 workshop papers
+  - [Books](#books): Elsevier and Springer Nature
+  - [Open-Source Book](#open-source-books): applied statistics in Python
+  - [Peer-Reviewed Papers](#peer-reviewed): IEEE, Journal of Physics, Applied and Computational Engineering, SSRN
+
+- **Thought Leadership**
+  - [Causal Inference Series](#causal-inference-series): 10 articles on freeCodeCamp
+  - [Industry Articles & Conference Talks](#articles): 25+ articles and 5 talks
+
+- **About**
+  - [What I Do](#what-i-do) | [Stack](#stack) | [Connect](#connect)
 
 ---
 
@@ -22,16 +44,16 @@ My work has shaped AI and data strategy across **retail media networks, AdTech, 
 **Core domains:**
 
 - **Ads & Marketing Measurement Science:** Incrementality Testing, Causal Inference (DiD, Synthetic Control, Propensity Scoring, Geo-Holdouts), Bayesian Media Mix Modeling (MMM), and Multi-Touch Attribution (MTA).
-- **Retail Media Networks (RMN) & Advertising Monetization:** omnichannel measurement strategy across retail media, CPG, AdTech, MarTech, and e-commerce.
-- **Product Experimentation & Statistical Evaluation:** causal inference for AI/LLM rollouts, sequential testing, uplift modeling, and rigorous agent evaluation.
-- **Production Agentic AI & Multi-LLM Systems:** multi-agent orchestration, heterogeneous model routing, runtime governance, and LLM reliability engineering.
+- **Retail Media Networks (RMN) & Advertising Monetization:** Omnichannel measurement strategy across retail media, CPG, AdTech, MarTech, and e-commerce.
+- **Product Experimentation & Statistical Evaluation:** Causal inference for AI/LLM rollouts, sequential testing, uplift modeling, and rigorous agent evaluation.
+- **Production Agentic AI & Multi-LLM Systems:** Multi-agent orchestration, heterogeneous model routing, runtime governance, and LLM reliability engineering.
 
 ---
 
 <a id="published-research"></a>
 ## Published Research, Books & Open-Source Statistics Handbook
 
-**[Google Scholar](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en)** · **[ORCID](https://orcid.org/0009-0008-0141-4690)**
+**[Google Scholar](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en)** | **[ORCID](https://orcid.org/0009-0008-0141-4690)**
 
 <a id="icml-papers"></a>
 **ICML 2026:** 4 papers published across various workshops at the top 3 global AI/ML conference.
@@ -59,9 +81,11 @@ My work has shaped AI and data strategy across **retail media networks, AdTech, 
 - 📘 [*AI for Advanced Manufacturing and Industrial Applications*](http://dx.doi.org/10.1007/978-3-031-86091-1), **Springer Nature**
 
 <a id="open-source-books"></a>
-**Open Source Books**
+**Open-Source Book**
 
 - 📘 [*Applied Statistics for Data Science, Machine Learning, and AI Engineers*](https://rudrendupaul.github.io/python-statistics-for-data-science-ml-ai-engineers/): A Practical, Open-Source Guide to Regression, Gradient Boosting, Bayesian Methods, and A/B Testing in Python
+
+  Source: [python-statistics-for-data-science-ml-ai-engineers](https://github.com/RudrenduPaul/python-statistics-for-data-science-ml-ai-engineers)
 
   A free, interactive statistics handbook for data scientists, ML engineers, and AI practitioners, built around one running dataset of simulated API response times from descriptive statistics through Bayesian experimentation.
 
@@ -72,9 +96,9 @@ My work has shaped AI and data strategy across **retail media networks, AdTech, 
 <a id="peer-reviewed"></a>
 **Peer-Reviewed Journal & Conference Papers (4)**
 
-| Reach | Topics | Articles |
+| Venue | Topics | Articles |
 |-------|--------|----------|
-| IEEE conference | Electricity price forecasting | [*Performance Comparison of Advanced Machine Learning Techniques for Electricity Price Forecasting*](https://ieeexplore.ieee.org/document/10318603) (2023 North American Power Symposium, IEEE) |
+| IEEE Conference | Electricity price forecasting | [*Performance Comparison of Advanced Machine Learning Techniques for Electricity Price Forecasting*](https://ieeexplore.ieee.org/document/10318603) (2023 North American Power Symposium, IEEE) |
 | Journal of Physics: Conference Series | Medical imaging, COVID-19 detection | [*xCovNet: A Wide Deep Learning Model for CXR-based COVID-19 Detection*](https://iopscience.iop.org/article/10.1088/1742-6596/2634/1/012056) (CONF-CIAP 2023) |
 | Applied and Computational Engineering | Currency forecasting, e-commerce | [*Automated Currency Transactions Forecasting for Global E-commerce*](http://dx.doi.org/10.54254/2755-2721/30/20230070) |
 | SSRN | Credit risk, financial inclusion | [*Credit Risk Evaluation for Financial Inclusion Using ML Optimization*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4690773) |
@@ -84,7 +108,7 @@ My work has shaped AI and data strategy across **retail media networks, AdTech, 
 <a id="causal-inference-series"></a>
 ## Causal Inference & Product Experimentation Series (freeCodeCamp, 14M+ Monthly Visitors)
 
-All Python notebooks: [product-experimentation-causal-inference-genai-llm](https://github.com/RudrenduPaul/product-experimentation-causal-inference-genai-llm) · [author page on freeCodeCamp](https://www.freecodecamp.org/news/author/rudrendupaul/)
+All Python notebooks: [product-experimentation-causal-inference-genai-llm](https://github.com/RudrenduPaul/product-experimentation-causal-inference-genai-llm) | [freeCodeCamp Author Page](https://www.freecodecamp.org/news/author/rudrendupaul/)
 
 | Method | Article |
 |--------|---------|
@@ -134,19 +158,19 @@ All Python notebooks: [product-experimentation-causal-inference-genai-llm](https
 <a id="merged-contributions"></a>
 ## Merged Contributions
 
-20 pull requests merged (one co-authored) across 10 repositories, verified against the GitHub API on January 1, 2027.
+20 pull requests merged (one co-authored) across 10 repositories, verified via the GitHub API.
 
 | Repository | Live Stars | Merged PRs | Key Impact |
 |------------|:----------:|:----------:|------------|
 | [Hugging Face Transformers](https://github.com/huggingface/transformers) | 170K+ | [3](https://github.com/huggingface/transformers/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | CUDA-without-GPU crash fix, type and docstring corrections |
 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68K+ | [2](https://github.com/scikit-learn/scikit-learn/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Clarified halving search and `VotingClassifier` behavior |
-| [Ray](https://github.com/ray-project/ray) | 44K+ | [1](https://github.com/ray-project/ray/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | PyTorch CIFAR tutorial correction |
 | [Pandas](https://github.com/pandas-dev/pandas) | 51K+ | [1](https://github.com/pandas-dev/pandas/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Docstring and API docs for `NDFrame.__invert__` |
+| [Ray](https://github.com/ray-project/ray) | 44K+ | [1](https://github.com/ray-project/ray/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | PyTorch CIFAR tutorial correction |
+| [Google ADK](https://github.com/google/adk-python) | 22K+ | [1](https://github.com/google/adk-python/commit/7a553b7954) | `adk web` crash fix for flat-module agents |
 | [Hugging Face PEFT](https://github.com/huggingface/peft) | 22K+ | [2](https://github.com/huggingface/peft/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Type annotations across core utility modules |
 | [Hugging Face TRL](https://github.com/huggingface/trl) | 20K+ | [5](https://github.com/huggingface/trl/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) + [1 co-authored](https://github.com/huggingface/trl/pull/8899) | Training chat templates for Llama 3, Qwen2.5, Phi-3, DeepSeek-V3, Mistral |
 | [Optuna](https://github.com/optuna/optuna) | 15K+ | [1](https://github.com/optuna/optuna/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | `QMCSampler` documentation rendering fix |
 | [Instructor](https://github.com/567-labs/instructor) | 14K+ | [1](https://github.com/567-labs/instructor/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Incomplete-output exceptions now reach callers |
-| [Google ADK](https://github.com/google/adk-python) | 22K+ | [1](https://github.com/google/adk-python/commit/7a553b7954) | `adk web` crash fix for flat-module agents |
 | [Hugging Face Accelerate](https://github.com/huggingface/accelerate) | 10K+ | [2](https://github.com/huggingface/accelerate/pulls?q=is%3Apr+author%3ARudrenduPaul+is%3Amerged) | Type hints for memory and checkpointing utilities |
 
 <details>
@@ -249,13 +273,13 @@ Submitted docstrings for the `Computer` and `AsyncComputer` abstract methods in 
 | Tool | Core Capability & Architecture | Stack / Ecosystem |
 |------|--------------------------------|-------------------|
 | [**agent-eval**](https://github.com/RudrenduPaul/agent-eval) | Statistical regression testing for LLM agents (p-values, effect size, 95% CIs) | Python / PyPI / npm / MCP |
-| [**MasteryTrace**](https://github.com/RudrenduPaul/MasteryTrace) | Bayesian Knowledge Tracing and IRT statistical mastery modeling | Python / TypeScript / PyPI / npm |
+| [**MasteryTrace**](https://github.com/RudrenduPaul/MasteryTrace) | Bayesian Knowledge Tracing and IRT statistical mastery modeling | Python / TypeScript / PyPI / npm / MCP |
 | [**toolgovern**](https://github.com/RudrenduPaul/toolgovern) | Runtime governance middleware gating shell, filesystem, network, and credential access | TypeScript / Python / npm / PyPI / MCP |
 | [**agent-observability**](https://github.com/RudrenduPaul/agent-observability) | Deterministic record-and-replay for LLM agent HTTP traffic | Python / PyPI / npm / MCP |
 | [**ReleaseGuard**](https://github.com/RudrenduPaul/ReleaseGuard) | Dataset and model PII and secrets scanning plus compliance-ready model cards | Python / PyPI / npm / MCP |
 | [**skillguard**](https://github.com/RudrenduPaul/skillguard) | Security scanner for third-party agent skills and prompt injection chaining | CLI / npm / PyPI / MCP |
-| [**memtrust**](https://github.com/RudrenduPaul/memtrust) | Independent benchmark harness for agent memory backends | Python / CLI / PyPI / npm |
-| [**TruthRoute**](https://github.com/RudrenduPaul/TruthRoute) | Cross-model divergence scoring across OpenAI, Anthropic, and Gemini | TypeScript / npm |
+| [**memtrust**](https://github.com/RudrenduPaul/memtrust) | Independent benchmark harness for agent memory backends | Python / CLI / PyPI / npm / MCP |
+| [**TruthRoute**](https://github.com/RudrenduPaul/TruthRoute) | Cross-model divergence scoring across OpenAI, Anthropic, and Gemini | TypeScript / npm / MCP |
 
 <details>
 <summary>View full catalog of 30+ agent-native CLIs & MCP servers</summary>
