@@ -17,7 +17,7 @@
 
 | Section | Jump to |
 |:--------|:--------|
-| **About** | [What I Do](#what-i-do) · [Stack](#stack) · [Connect](#connect) |
+| **About** | [What I Do](#what-i-do) · [Tech Stack](#tech-stack) · [Connect](#connect) |
 | **Research & Books** | [ICML 2026](#icml-papers) · [NeurIPS 2026](#neurips-papers) · [Books](#books) · [Open-Source Book](#open-source-books) · [Peer-Reviewed Papers](#peer-reviewed) |
 | **Thought Leadership** | [Causal Inference Series](#causal-inference-series) · [Articles & Conference Talks](#articles) |
 | **Open Source** | [Merged Contributions](#merged-contributions) · [Agent-Native Tools](#open-source-agent-native-tools) |
@@ -320,15 +320,20 @@ Downloads: npm for calendar year 2026 plus PyPI for the last 180 days (mirrors e
 
 ---
 
-## Stack
+## Tech Stack
 
-`Causal Inference` · `Bayesian Modeling` · `Experimentation` · `Python` · `SQL` · `Spark` · `PyTorch` · `Scikit-learn` · `LLMs / GenAI` · `Agentic AI / MCP` · `LangChain` · `vLLM` · `Hugging Face` · `TypeScript` · `Claude Code`
+| Area | Tools & Methods |
+|:-----|:----------------|
+| **Measurement Science** | Causal Inference · Bayesian Modeling · Experimentation |
+| **GenAI & Agentic AI** | LLMs / GenAI · Agentic AI / MCP · LangChain · Claude Code |
+| **Machine Learning** | PyTorch · Scikit-learn · Hugging Face · vLLM |
+| **Languages & Data** | Python · SQL · Spark · TypeScript |
 
 ---
 
 ## Connect
 
-| | |
+| Channel | Link |
 |--|--|
 | 💼 LinkedIn | [linkedin.com/in/rudrendupaul](https://www.linkedin.com/in/rudrendupaul) |
 | 🎓 Google Scholar | [scholar.google.com/citations?user=QeEeFN0AAAAJ](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en) |
