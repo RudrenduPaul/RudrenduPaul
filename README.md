@@ -15,7 +15,7 @@
 
 ## Contents
 
-- [What I Do](#what-i-do)
+- **[What I Do](#what-i-do)**
 
 - **[Published Research, Books & Statistics Handbook](#published-research)**
   - [ICML 2026 Papers](#icml-papers): 4 workshop papers
@@ -24,15 +24,17 @@
   - [Open-Source Book](#open-source-books): applied statistics in Python
   - [Peer-Reviewed Papers](#peer-reviewed): IEEE, Journal of Physics, Applied and Computational Engineering, SSRN
 
-- **Thought Leadership**
+- **[Thought Leadership](#causal-inference-series)**
   - [Causal Inference Series](#causal-inference-series): 10 articles on freeCodeCamp
   - [Industry Articles & Conference Talks](#articles): 25+ articles and 5 talks
 
-- **Open Source Contributions**
+- **[Open Source Contributions](#merged-contributions)**
   - [Merged Contributions](#merged-contributions): 20 merged PRs across 10 repositories
   - [Agent-Native Tools](#open-source-agent-native-tools): 30+ CLIs, MCP servers, and libraries
 
-- [Stack](#stack) | [Connect](#connect)
+- **[Stack](#stack)**
+
+- **[Connect](#connect)**
 
 ---
 
