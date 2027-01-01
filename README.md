@@ -15,26 +15,12 @@
 
 ## Contents
 
-- **[What I Do](#what-i-do)**
-
-- **[Published Research, Books & Statistics Handbook](#published-research)**
-  - [ICML 2026 Papers](#icml-papers): 4 workshop papers
-  - [NeurIPS 2026 Papers](#neurips-papers): 3 workshop papers
-  - [Books](#books): Elsevier and Springer Nature
-  - [Open-Source Book](#open-source-books): applied statistics in Python
-  - [Peer-Reviewed Papers](#peer-reviewed): IEEE, Journal of Physics, Applied and Computational Engineering, SSRN
-
-- **[Thought Leadership](#causal-inference-series)**
-  - [Causal Inference Series](#causal-inference-series): 10 articles on freeCodeCamp
-  - [Industry Articles & Conference Talks](#articles): 25+ articles and 5 talks
-
-- **[Open Source Contributions](#merged-contributions)**
-  - [Merged Contributions](#merged-contributions): 20 merged PRs across 10 repositories
-  - [Agent-Native Tools](#open-source-agent-native-tools): 30+ CLIs, MCP servers, and libraries
-
-- **[Stack](#stack)**
-
-- **[Connect](#connect)**
+| Section | Jump to |
+|:--------|:--------|
+| **About** | [What I Do](#what-i-do) · [Stack](#stack) · [Connect](#connect) |
+| **Research & Books** | [ICML 2026](#icml-papers) · [NeurIPS 2026](#neurips-papers) · [Books](#books) · [Open-Source Book](#open-source-books) · [Peer-Reviewed Papers](#peer-reviewed) |
+| **Thought Leadership** | [Causal Inference Series](#causal-inference-series) · [Articles & Conference Talks](#articles) |
+| **Open Source** | [Merged Contributions](#merged-contributions) · [Agent-Native Tools](#open-source-agent-native-tools) |
 
 ---
 
