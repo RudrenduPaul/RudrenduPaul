@@ -337,6 +337,7 @@ Downloads: npm for calendar year 2026 plus PyPI for the last 180 days (mirrors e
 |--|--|
 | 💼 LinkedIn | [linkedin.com/in/rudrendupaul](https://www.linkedin.com/in/rudrendupaul) |
 | 🎓 Google Scholar | [scholar.google.com/citations?user=QeEeFN0AAAAJ](https://scholar.google.com/citations?user=QeEeFN0AAAAJ&hl=en) |
+| 📄 arXiv | [arxiv.org/a/paul_r_1](https://arxiv.org/a/paul_r_1.html) |
 | 📚 Research (ORCID) | [orcid.org/0009-0008-0141-4690](https://orcid.org/0009-0008-0141-4690) |
 | 📦 npm | [npmjs.com/~rudrendu_paul_packages](https://www.npmjs.com/~rudrendu_paul_packages) |
 | 🐍 PyPI | [pypi.org/user/Rudrendu](https://pypi.org/user/Rudrendu/) |
